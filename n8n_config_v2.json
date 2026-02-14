@@ -1,0 +1,15 @@
+{
+    "webhook_url": "https://amhashmi.app.n8n.cloud/webhook/73d47c4e-b2db-4b73-bb34-f4a683de3193",
+    "image_folder": "C:\\Cursor Projects\\TradingView Combined\\downloads\\screenshots",
+    "csv_folder": "C:\\Cursor Projects\\TradingView Combined\\downloads",
+    "csv_last_upload_folder": "C:\\Cursor Projects\\TradingView Combined\\downloads\\LastUpload",
+    "archive_folder": "C:\\Cursor Projects\\TradingView Combined\\downloads\\screenshots\\Archive",
+    "csv_archive_folder": "C:\\Cursor Projects\\TradingView Combined\\downloads\\Archive",
+    "when_no_new_rows": "upload_zeros",
+    "delete_after_upload": false,
+    "file_field_name": "file",
+    "require_complete_sets": true,
+    "skip_periods": ["1M"],
+    "headers": {},
+    "additional_data": {}
+}
